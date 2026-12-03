@@ -1,0 +1,1 @@
+# Creating my own Local AI agent. I will be running gemma 4 12b 
